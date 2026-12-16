@@ -1,0 +1,33 @@
+{
+  "owner_email_regex": "owner@example\\.com|company-a\\.example",
+  "companies": [
+    {
+      "folder": "01_Company_A",
+      "label": "Company_A",
+      "match_regex": "\\bCompany_A\\b",
+      "attachment_hint_regex": "ACCOUNT_ID_A"
+    },
+    {
+      "folder": "02_Company_B",
+      "label": "Company_B",
+      "match_regex": "\\bCompany_B\\b",
+      "attachment_hint_regex": "ACCOUNT_ID_B"
+    },
+    {
+      "folder": "03_Personal_PF",
+      "label": "Personal_PF",
+      "match_regex": "\\bPersonal\\s*\\(PF\\)|\\bPF\\b",
+      "attachment_hint_regex": ""
+    }
+  ],
+  "whatsapp_channels": [
+    {
+      "scope_regex": "01-(?:Chatwhatsapp_)?Contact_A|WA\\s*\\(01\\)",
+      "filename_regex": "01-(?:Chatwhatsapp_)?Contact_A"
+    },
+    {
+      "scope_regex": "02-(?:Chatwhatsapp_)?Contact_B|WA\\s*\\(02\\)",
+      "filename_regex": "02-(?:Chatwhatsapp_)?Contact_B"
+    }
+  ]
+}

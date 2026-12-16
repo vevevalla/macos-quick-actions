@@ -1,0 +1,7 @@
+.DS_Store
+._*
+__MACOSX/
+*.tmp
+*.log
+config.json
+.env
